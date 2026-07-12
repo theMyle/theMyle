@@ -63,15 +63,6 @@ I love exploring <strong>algorithms</strong> and <strong>systems design</strong>
   </li>
 
   <li>
-    <strong>Contractual Development - Krisandy's Logistics</strong>
-    <ul>
-      <li>Developed a Truck Operations Management System for logistics operations.</li>
-      <li>Streamlined fleet management, employee records, trip monitoring, and invoice processing.</li>
-      <li>Migrated Excel-based workflows into a centralized system.</li>
-    </ul>
-  </li>
-
-  <li>
     <strong>Electronics & Embedded Systems</strong>
     <ul>
       <li>Worked on embedded and hardware-related client projects.</li>
