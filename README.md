@@ -4,10 +4,6 @@
 
 I enjoy algorithms, systems design, and understanding how things work under the hood. I also care about practical security and take on embedded/hardware projects from time to time.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-theMyle-F28A1A?style=social)](https://themyle.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-johnk64-0A66C2?style=social)](https://www.linkedin.com/in/johnk64)
-[![Email](https://img.shields.io/badge/Email-johnkyledesamparo5%40gmail.com-555555?style=social)](mailto:johnkyledesamparo5@gmail.com)
-
 ---
 
 ## Quick facts
