@@ -4,16 +4,16 @@
 
 I enjoy algorithms, systems design, and understanding how things work under the hood. I also care about practical security and take on embedded/hardware projects from time to time.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-theMyle-F28A1A?style=for-the-badge)](https://themyle.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-johnk64-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/johnk64)
-[![Email](https://img.shields.io/badge/Email-johnkyledesamparo5%40gmail.com-555555?style=for-the-badge&logo=gmail&logoColor=white)](mailto:johnkyledesamparo5@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-theMyle-F28A1A?style=social)](https://themyle.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-johnk64-0A66C2?style=social)](https://www.linkedin.com/in/johnk64)
+[![Email](https://img.shields.io/badge/Email-johnkyledesamparo5%40gmail.com-555555?style=social)](mailto:johnkyledesamparo5@gmail.com)
 
 ---
 
 ## Quick facts
 
 - **Education:** Bachelor of Science in Computer Science — 2026
-- **Main focus:** Full-stack, backend, systems design, databases
+- **Main focus:** Full-stack, backend, systems design, cloud
 - **Also into:** Cloud, CI/CD, embedded systems, workflow automation
 - **Interests:** Algorithms, software security, low-level computing, plants, and animals
 
@@ -61,7 +61,7 @@ Full-stack interactive e-learning platform for CCDI Sorsogon. It teaches data st
 
 CLI tool for Sorsogon Community Innovation Labs that streamlines Azure credential and secret acquisition workflows for teams working in Azure environments.
 
-### Sorsogon Community Innovation Labs
+### [Sorsogon Community Innovation Labs](https://www.innovationlabs.ph/)
 
 Worked independently on the backend, infrastructure, and cloud side of community-focused platforms — including services, APIs, hosting, deployment, and release workflows.
 
@@ -86,9 +86,7 @@ Worked independently on the backend, infrastructure, and cloud side of community
 
 ---
 
-## A little fun
-
-I love plants and animals. 🌱🐾
+## Example
 
 <p align="center">
   <img src="https://media.giphy.com/media/3o7btPCcdNniyf0ArS/giphy.gif" alt="Coding animation" height="130" />
